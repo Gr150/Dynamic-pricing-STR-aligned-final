@@ -1,0 +1,8 @@
+data/raw/
+data/processed/*.parquet
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+reports/deck_build/*.pptx
+reports/deck_build/*.pdf
